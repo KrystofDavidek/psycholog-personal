@@ -42,7 +42,7 @@ export const PRICING = {
     description: 'Individuální konzultace, psychoterapie a poradenství',
   },
   report: {
-    price: 1400,
+    price: 1500,
     currency: 'Kč',
     unit: 'normostrana',
     description: 'Vypracování psychologické zprávy',
