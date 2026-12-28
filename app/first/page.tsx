@@ -6,7 +6,7 @@ import img2 from '@/assets/pracovna2.png'
 
 export const metadata: Metadata = {
   title: 'První setkání',
-  description: 'Jak probíhá první setkání s psychologem. Ceník služeb – 1 400 Kč / 50 min. Možnost příspěvku od vybraných zdravotních pojišťoven. Objednání telefonicky nebo e-mailem.',
+  description: 'Jak probíhá první setkání s psychologem. Ceník služeb – 1 500 Kč / 50 min. Možnost příspěvku od vybraných zdravotních pojišťoven. Objednání telefonicky nebo e-mailem.',
   alternates: { canonical: 'https://www.psycholog-terapeut-brno.cz/první-setkání' },
   openGraph: {
     url: 'https://www.psycholog-terapeut-brno.cz/první-setkání',
@@ -55,7 +55,7 @@ export default function First() {
               <div className="space-y-6">
                 <div className="border-l-4 border-primary-500 pl-4">
                   <p className="text-sm text-gray-600 mb-1">Individuální konzultace, psychoterapie a poradenství</p>
-                  <p className="text-3xl font-bold text-primary-600">1 400 Kč<span className="text-lg text-gray-500"> / 50 min</span></p>
+                  <p className="text-3xl font-bold text-primary-600">1 500 Kč<span className="text-lg text-gray-500"> / 50 min</span></p>
                 </div>
 
                 <div className="border-l-4 border-secondary-500 pl-4">

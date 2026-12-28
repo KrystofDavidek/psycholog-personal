@@ -36,7 +36,7 @@ export const EXTERNAL_LINKS = {
 
 export const PRICING = {
   consultation: {
-    price: 1400,
+    price: 1500,
     currency: 'Kč',
     duration: '50 min',
     description: 'Individuální konzultace, psychoterapie a poradenství',

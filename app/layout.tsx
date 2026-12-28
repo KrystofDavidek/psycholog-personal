@@ -100,7 +100,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                     longitude: 16.5990,
                   },
                   image: 'https://www.psycholog-terapeut-brno.cz/static/images/profilovka-orez.png',
-                  priceRange: '1 400 Kč / 50 min',
+                  priceRange: '1 500 Kč / 50 min',
                   areaServed: {
                     '@type': 'City',
                     name: 'Brno',
