@@ -54,7 +54,7 @@ const first = () => {
         <div className="grid gap-4 mt-4 xl:grid-cols-3 2xl:grid-cols-4">
           <div className="2xl:col-span-2">
             <p className="pb-4">Cena poskytovaných služeb:</p>
-            <p>Individuální konzultace, psychoterapie a poradenství: 1400 Kč/50 minut.</p>
+            <p>Individuální konzultace, psychoterapie a poradenství: 1500 Kč/50 minut.</p>
             <p className="pb-4">Vypracování psychologické zprávy: 1400 Kč/normostrana.</p>
             <p className="pb-4">
               Zrušení domluveného setkání 24 hodin předem je zdarma. V případě zrušení domluveného setkání později než 24 hodin
